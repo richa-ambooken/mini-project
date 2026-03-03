@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1e1e2f, #252540);
+  color: white;
+}
+
+.title {
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 15px;
+  width: 300px;
+  margin: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+input, button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  background: #6c5ce7;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a29bfe;
+}
+
+.meter {
+  background: #444;
+  height: 20px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+#confidenceBar {
+  height: 100%;
+  width: 0%;
+  background: limegreen;
+  border-radius: 10px;
+}
+
+.risk {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.matrix {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.matrix div {
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  border-radius: 10px;
+}
